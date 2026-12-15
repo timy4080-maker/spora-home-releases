@@ -4,7 +4,7 @@ Spora Home позволяет запустить свой сервер пере�
 
 ## Скачать
 
-**Android · [Spora Home 0.4.5 Preview](https://github.com/timy4080-maker/spora-home-releases/releases/tag/v0.4.5-preview)** · [Скачать APK](https://github.com/timy4080-maker/spora-home-releases/releases/download/v0.4.5-preview/spora-home-0.4.5-preview.apk) · [Список изменений](docs/releases/v0.4.5-preview.md)
+**Android · [Spora Home 0.4.6 Preview](https://github.com/timy4080-maker/spora-home-releases/releases/tag/v0.4.6-preview)** · [Скачать APK](https://github.com/timy4080-maker/spora-home-releases/releases/download/v0.4.6-preview/spora-home-0.4.6-preview.apk) · [Список изменений](docs/releases/v0.4.6-preview.md)
 
 **Сервер для локальной сети · [0.1.0 Preview 1](https://github.com/timy4080-maker/spora-home-releases/releases/tag/v0.1.0-preview.1)** · [Все выпуски](https://github.com/timy4080-maker/spora-home-releases/releases)
 
@@ -12,7 +12,7 @@ Spora Home позволяет запустить свой сервер пере�
 |---|---|
 | Обычный компьютер на Linux с процессором Intel или AMD | [Сервер для Linux x86‑64](https://github.com/timy4080-maker/spora-home-releases/releases/download/v0.1.0-preview.1/spora-home-linux-amd64.tar.gz) |
 | Raspberry Pi с 64‑битной Linux или другой компьютер на ARM64 | [Сервер для Linux ARM64](https://github.com/timy4080-maker/spora-home-releases/releases/download/v0.1.0-preview.1/spora-home-linux-arm64.tar.gz) |
-| Телефон с Android | [Spora Home 0.4.5 Preview](https://github.com/timy4080-maker/spora-home-releases/releases/download/v0.4.5-preview/spora-home-0.4.5-preview.apk) |
+| Телефон с Android | [Spora Home 0.4.6 Preview](https://github.com/timy4080-maker/spora-home-releases/releases/download/v0.4.6-preview/spora-home-0.4.6-preview.apk) |
 
 ## С чего начать
 
@@ -20,7 +20,7 @@ Spora Home позволяет запустить свой сервер пере�
 2. **Вас пригласили.** Установите полученный APK и откройте ссылку от владельца сервера. [Инструкция для Android](docs/android.md)
 3. **Уже подключились.** Добавьте собеседника и отправьте первое сообщение. [Как открыть чат](docs/android.md#как-открыть-чат)
 
-Для серверных архивов из таблицы телефоны и сервер должны находиться в одной локальной сети. Для тестового сервера с доступом через интернет можно использовать мобильную сеть. Ссылка подключает телефон к серверу. Для начала переписки собеседники обмениваются отпечатками и приглашениями. [Если что-то не получается](docs/help.md)
+Для серверных архивов из таблицы телефоны и сервер должны находиться в одной локальной сети. Для тестового сервера с доступом через интернет можно использовать мобильную сеть. Ссылка подключает телефон к серверу. Чтобы начать переписку, откройте «Новый контакт». На тестовом сервере можно отсканировать QR-код собеседника. Для локального сервера используйте обмен отпечатками и ссылками. [Если что-то не получается](docs/help.md)
 
 ## О репозитории
 
