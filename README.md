@@ -4,7 +4,7 @@ Spora Home позволяет запустить свой сервер пере�
 
 ## Скачать
 
-**Android · [Spora Home 0.4.6 Preview](https://github.com/timy4080-maker/spora-home-releases/releases/tag/v0.4.6-preview)** · [Скачать APK](https://github.com/timy4080-maker/spora-home-releases/releases/download/v0.4.6-preview/spora-home-0.4.6-preview.apk) · [Список изменений](docs/releases/v0.4.6-preview.md)
+**Android · [Spora Home 0.4.7 Preview](https://github.com/timy4080-maker/spora-home-releases/releases/tag/v0.4.7-preview)** · [Скачать APK](https://github.com/timy4080-maker/spora-home-releases/releases/download/v0.4.7-preview/spora-home-0.4.7-preview.apk) · [Список изменений](docs/releases/v0.4.7-preview.md)
 
 **Сервер для локальной сети · [0.1.0 Preview 1](https://github.com/timy4080-maker/spora-home-releases/releases/tag/v0.1.0-preview.1)** · [Все выпуски](https://github.com/timy4080-maker/spora-home-releases/releases)
 
@@ -12,7 +12,7 @@ Spora Home позволяет запустить свой сервер пере�
 |---|---|
 | Обычный компьютер на Linux с процессором Intel или AMD | [Сервер для Linux x86‑64](https://github.com/timy4080-maker/spora-home-releases/releases/download/v0.1.0-preview.1/spora-home-linux-amd64.tar.gz) |
 | Raspberry Pi с 64‑битной Linux или другой компьютер на ARM64 | [Сервер для Linux ARM64](https://github.com/timy4080-maker/spora-home-releases/releases/download/v0.1.0-preview.1/spora-home-linux-arm64.tar.gz) |
-| Телефон с Android | [Spora Home 0.4.6 Preview](https://github.com/timy4080-maker/spora-home-releases/releases/download/v0.4.6-preview/spora-home-0.4.6-preview.apk) |
+| Телефон с Android | [Spora Home 0.4.7 Preview](https://github.com/timy4080-maker/spora-home-releases/releases/download/v0.4.7-preview/spora-home-0.4.7-preview.apk) |
 
 ## С чего начать
 
