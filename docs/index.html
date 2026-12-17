@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="ru">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'unsafe-inline'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<title>Приглашение · Spora Home</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 75% 0,#50358a,transparent 58%),linear-gradient(155deg,#241a46,#141834 70%,#104449);min-height:100svh;font:17px/1.5 system-ui;color:#faf7ff;text-align:center;padding:5vh 20px}
+main{max-width:430px;margin:auto}img{width:128px;height:128px;object-fit:contain}header{color:#86ffe4;font-weight:700;letter-spacing:.23em;font-size:13px}h1{font-size:30px;line-height:1.16;margin:16px 0}p{color:#e4defb}a{color:#89fff0}button,.action{display:block;width:100%;padding:16px;border:0;border-radius:19px;background:#81f5d9;color:#151330;font:600 16px system-ui;text-decoration:none;margin:12px auto;cursor:pointer}#open{background:#ffffff14;border:1px solid #ffffff44;color:white}small{color:#c9c4e7;display:block;margin:20px auto;font-size:14px}[hidden]{display:none}
+</style>
+<main>
+<img src="spora.png" alt="">
+<header>SPORA HOME</header>
+<h1 id="title">Установка на Android</h1>
+<p id="info">Установите приложение, затем откройте ссылку от собеседника.</p>
+<a class="action" id="open" hidden>Открыть Spora</a>
+<button id="save" hidden>Скачать и сохранить приглашение</button>
+<p id="status" role="status"></p>
+<a id="apk" href="https://github.com/timy4080-maker/spora-home-releases/releases/download/v0.5.1-preview/spora-home-0.5.1-preview.apk">Скачать APK без копирования</a>
+<small>Android 8+ · 0.5.1 Preview<br>Принимайте приглашения только от знакомых. Перед подключением сверьте шесть цифр по звонку.</small>
+</main>
+<script src="invite.js"></script>
+</html>
